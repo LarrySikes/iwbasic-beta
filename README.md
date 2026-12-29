@@ -1,16 +1,17 @@
 # IWBasic Windows beta
 
-This repository contains **download packages only** for IWBasic beta testers.
+This repository is release notes only.
 
-There is **no compiler source code** here.
+There is **no compiler source code** here, and the zip is **not** posted here.
 
 ## Download
 
-Open **Releases** (right side of this page) and download:
+Get IWBC from the Ionic Wind download page:
 
-**`iwbasic-selfcontained-win64-*.zip`**
+https://ionicwind.com/download.php
 
-Do **not** download "Source code (zip)" — that is only this short readme page.
+New purchase: $29.99  
+Previous owners: $10.00 with the email on the customer account
 
 ## After download
 
@@ -22,6 +23,6 @@ If Windows says "protected your PC" → **More info** → **Run anyway**.
 
 ## Feedback
 
-Fill in `doc\BETA_TESTER_CHECKLIST.txt` from the zip and send it back with `VERSION.txt`.
+Use the forum: https://www.ionicwind.com/forums/index.php
 
 Copyright IonicWind Software 2026
